@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1756.8926"
+   height="833.29791"
+   viewBox="0 0 464.8445 220.47673"
+   version="1.1"
+   id="svg1"
+   inkscape:export-filename="ketum-bar.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <title
+     id="title14">Ketum Bar</title>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0"
+     inkscape:showpageshadow="false"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="true"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showborder="false"
+     borderlayer="false"
+     labelstyle="default">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="464.84451"
+       height="220.47673"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient7"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#c2a378;stop-opacity:1;"
+         offset="0"
+         id="stop7" />
+      <stop
+         style="stop-color:#28170b;stop-opacity:1"
+         offset="1"
+         id="stop8" />
+    </linearGradient>
+    <rect
+       x="473.90814"
+       y="546.19922"
+       width="485.95663"
+       height="178.71959"
+       id="rect2" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient7"
+       id="linearGradient8"
+       x1="-4.3273921"
+       y1="161.67709"
+       x2="23.291353"
+       y2="239.38774"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="rotate(-25.384754,-104.68632,-204.3949)" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-17.265945,-28.40537)">
+    <g
+       id="g14"
+       transform="matrix(1.3698605,0,0,1.3698605,-42.854923,-50.103765)">
+      <path
+         id="rect1"
+         style="fill:url(#linearGradient8);fill-opacity:1;stroke-width:0.413206"
+         d="m 189.48709,62.501152 c -2.6841,-0.91839 -5.50414,-1.25015 -8.26174,-0.93823 -14.0827,-6.10239 -32.08814,-5.83848 -48.85294,2.11656 L 78.144842,89.411088 C 50.276548,102.63485 36.702278,131.95502 47.70926,155.1516 c 11.006987,23.19658 42.303784,31.22564 70.17208,18.00189 l 54.22756,-25.7316 c 17.75177,-8.42337 29.70378,-23.37776 33.19702,-39.12055 6.58282,-6.10943 7.81075,-16.759672 2.45783,-25.414369 l -6.90499,-11.164359 c -2.80189,-4.53014 -6.89816,-7.69082 -11.37167,-9.22146 z" />
+      <text
+         xml:space="preserve"
+         transform="matrix(0.26458333,0,0,0.26458333,1.5695322,-22.027139)"
+         id="text1"
+         style="font-size:192px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect2);fill:#000000"><tspan
+           x="473.9082"
+           y="894.79297"
+           id="tspan4"><tspan
+             style="font-size:85.3333px"
+             id="tspan1">K</tspan></tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:152.708px;font-family:'Noto Serif';-inkscape-font-specification:'Noto Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke-width:2.38604"
+         x="27.568918"
+         y="283.43732"
+         id="text3"
+         transform="scale(1.5711567,0.63647375)"><tspan
+           sodipodi:role="line"
+           id="tspan3"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:152.708px;font-family:'Noto Serif';-inkscape-font-specification:'Noto Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke-width:2.38604"
+           x="27.568918"
+           y="283.43732">K</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:88.1053px;font-family:'Noto Serif';-inkscape-font-specification:'Noto Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke-width:1.37663"
+         x="128.95543"
+         y="342.92081"
+         id="text3-1"
+         transform="scale(1.5711567,0.63647375)"><tspan
+           sodipodi:role="line"
+           id="tspan3-2"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:88.1053px;font-family:'Noto Serif';-inkscape-font-specification:'Noto Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke-width:1.37663"
+           x="128.95543"
+           y="342.92081">B</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:71.4182px;font-family:'Noto Serif';-inkscape-font-specification:'Noto Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke-width:3.3085"
+         x="174.282"
+         y="183.90977"
+         id="text3-5"
+         transform="scale(1.0990594,0.90986892)"><tspan
+           sodipodi:role="line"
+           id="tspan3-6"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:71.4182px;font-family:'Noto Serif';-inkscape-font-specification:'Noto Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke-width:3.3085"
+           x="174.282"
+           y="183.90977">etum</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:76.8597px;font-family:'Noto Serif';-inkscape-font-specification:'Noto Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke-width:3.56058"
+         x="233.22682"
+         y="268.71677"
+         id="text3-5-8"
+         transform="scale(1.2300734,0.81295961)"><tspan
+           sodipodi:role="line"
+           id="tspan3-6-8"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:76.8597px;font-family:'Noto Serif';-inkscape-font-specification:'Noto Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke-width:3.56058"
+           x="233.22682"
+           y="268.71677">ar</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:152.708px;font-family:'Noto Serif';-inkscape-font-specification:'Noto Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke-width:2.38604"
+         x="130.18849"
+         y="277.97977"
+         id="text3-7"
+         transform="scale(1.5711567,0.63647375)"><tspan
+           sodipodi:role="line"
+           id="tspan3-7"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:152.708px;font-family:'Noto Serif';-inkscape-font-specification:'Noto Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke-width:2.38604"
+           x="130.18849"
+           y="277.97977" /><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:152.708px;font-family:'Noto Serif';-inkscape-font-specification:'Noto Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke-width:2.38604"
+           x="130.18849"
+           y="468.86475"
+           id="tspan14" /></text>
+      <rect
+         style="fill:#000000;fill-opacity:1;stroke-width:0.193146"
+         id="rect14"
+         width="139.47612"
+         height="5.7162337"
+         x="62.180267"
+         y="198.50276"
+         rx="0"
+         ry="5.7162337" />
+    </g>
+  </g>
+  <metadata
+     id="metadata14">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Ketum Bar</dc:title>
+        <dc:date>Thursday, 26 Nov 2026</dc:date>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Rahmad Arfa</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <cc:license
+           rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+        <dc:rights>
+          <cc:Agent>
+            <dc:title>CC-BY-SA 2026 Rahmad Arfa</dc:title>
+          </cc:Agent>
+        </dc:rights>
+        <dc:description>Ketum Bar Icon Logo</dc:description>
+        <dc:source>github.com/ketum-bar-logo</dc:source>
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Notice" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

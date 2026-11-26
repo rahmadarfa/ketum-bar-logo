@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="881.48578"
+   height="637.28223"
+   viewBox="0 0 233.22645 168.61425"
+   version="1.1"
+   id="svg1"
+   inkscape:export-filename="ketum-bar.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <title
+     id="title14">Ketum Bar (Icon)</title>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0"
+     inkscape:showpageshadow="false"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="true"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showborder="false"
+     borderlayer="false"
+     labelstyle="default">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="233.22646"
+       height="168.61424"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-16.207611,-51.159536)">
+    <path
+       id="rect1"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.566035"
+       d="m 172.257,51.211212 c -11.44833,0.407614 -23.35598,3.222658 -34.8387,8.671306 L 63.134462,95.131012 C 49.207223,101.73961 37.886204,111.2828 29.855357,122.28284 h 92.193853 v 0.0842 h 1.42782 v 0.20257 h 1.77457 v 4.07107 h 0.38241 v 5.5919 h -4.27261 c -4.82047,0 -9.31253,0.22178 -13.47566,0.6656 -4.16314,0.44381 -7.44963,1.33145 -9.859867,2.66288 -2.410237,1.33144 -3.615283,3.41763 -3.615283,6.25802 v 31.52624 l 64.44981,-29.89275 c 4.82048,-2.21905 8.43561,-4.12699 10.84585,-5.72471 2.62935,-1.59772 4.49221,-2.97349 5.58777,-4.1274 0.0937,-0.0987 0.18301,-0.19636 0.26872,-0.29249 -0.62459,-0.25854 -1.44731,-0.45689 -2.46858,-0.5948 -1.8855,-0.31825 -4.50352,-0.52233 -7.85379,-0.61236 -0.27098,-0.001 -0.54539,-0.002 -0.82372,-0.002 v -0.0176 c -1.08885,-0.0225 -2.24977,-0.0341 -3.48299,-0.0341 v -4.30568 c -0.0337,-2e-5 -0.0675,0 -0.10129,0 v -5.4591 h 72.63588 v 0.0848 h 1.4273 v 0.20257 h 1.77509 v 1.12345 c 0.23887,-0.8927 0.45777,-1.78811 0.65681,-2.68511 9.01755,-8.36907 10.69948,-22.958165 3.36672,-34.813893 L 231.23531,70.90045 c -3.8382,-6.20566 -9.44978,-10.535541 -15.57786,-12.632304 -3.67684,-1.258066 -7.53961,-1.71248 -11.31714,-1.285193 -9.64567,-4.179711 -20.63498,-6.179354 -32.08331,-5.771741 z M 26.406988,127.4231 c -11.132605,18.12333 -13.701765,39.35131 -4.965071,57.7634 5.365685,11.30786 14.250725,19.98441 25.191744,25.65425 2.861672,-0.4831 5.212756,-1.19899 7.052799,-2.14768 2.62935,-1.33143 3.943946,-3.28393 3.943946,-5.85804 v -62.82614 c -0.353864,-2.04498 -1.634737,-3.58929 -3.84266,-4.63279 -2.410237,-1.33143 -5.697243,-2.17451 -9.86038,-2.52956 -2.837102,-0.31925 -5.901064,-0.5238 -9.191687,-0.6134 -0.156875,-4.7e-4 -0.313997,-5.2e-4 -0.471806,-5.2e-4 h -4.272607 v -0.0517 h -3.482992 v -4.30568 h -0.101286 z m 207.368222,4.75268 c -3.86167,0.1821 -7.58954,0.68933 -11.18381,1.52135 -4.38225,0.97639 -8.98386,2.39672 -13.80433,4.26073 -4.82047,1.864 -10.07937,4.08285 -15.7763,6.65695 l -43.87587,19.9807 29.13672,16.44654 13.58057,-6.44405 c 20.06666,-9.52183 34.72323,-25.13636 41.92302,-42.42222 z M 120.33666,177.6407 94.41059,188.0194 v 16.90904 c 0.528858,1.56484 1.606351,2.82638 3.232877,3.78479 2.111599,1.16646 4.926433,1.97669 8.383463,2.46186 2.42695,0.22113 5.05823,0.30412 7.69979,0.38034 1.28445,-0.5401 2.56599,-1.10388 3.84111,-1.70894 l 32.01562,-15.19184 z" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:209.189px;font-family:'Noto Serif';-inkscape-font-specification:'Noto Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke-width:3.26854"
+       x="9.815937"
+       y="345.29907"
+       id="text3"
+       transform="scale(1.5711567,0.63647375)"><tspan
+         sodipodi:role="line"
+         id="tspan3"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:209.189px;font-family:'Noto Serif';-inkscape-font-specification:'Noto Serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke-width:3.26854"
+         x="9.815937"
+         y="345.29907">K</tspan></text>
+  </g>
+  <metadata
+     id="metadata14">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Ketum Bar (Icon)</dc:title>
+        <dc:date>Thursday, 26 Nov 2026</dc:date>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Rahmad Arfa</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <cc:license
+           rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+        <dc:rights>
+          <cc:Agent>
+            <dc:title>CC-BY-SA 2026 Rahmad Arfa</dc:title>
+          </cc:Agent>
+        </dc:rights>
+        <dc:description>Ketum Bar Icon Logo</dc:description>
+        <dc:source>github.com/ketum-bar-logo</dc:source>
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Notice" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
